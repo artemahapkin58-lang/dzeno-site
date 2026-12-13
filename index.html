@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Разработка современных сайтов для бизнеса под ключ.">
+    <title>Dzeno Digital — Создание сайтов под ключ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- WEBSTUDIO CINEMATIC PRELOADER -->
+<div class="preloader" id="preloader">
+    <div class="preloader-logo">WEBSTUDIO</div>
+    <div class="preloader-line"></div>
+    <div class="preloader-caption">DIGITAL EXPERIENCE</div>
+</div>
+
+    <div class="mouse-glow"></div>
+    <div class="liquid-silver"></div>
+    <div class="scroll-progress"></div>
+
+    <header class="header">
+        <a href="#" class="logo">Dzeno<span>.</span></a>
+
+        <nav class="navigation">
+            <a href="#services">Услуги</a>
+            <a href="#portfolio">Проекты</a>
+            <a href="#prices">Стоимость</a>
+        </nav>
+
+<a href="#contact" class="header-button">
+    <span class="button-text">СОЗДАТЬ ПРОЕКТ</span>
+    <span class="button-arrow">↗</span>
+</a>
+    </header>
+
+    <div class="lamp-switch" id="lamp-switch">
+        <div class="lamp-cord"></div>
+        <button class="lamp-pull" id="lamp-pull" aria-label="Переключить тему">
+            <span></span>
+        </button>
+    </div>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+
+<div class="sakura-tree">
+    <svg viewBox="0 0 700 650" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <!-- Глубина и оттенки лепестков -->
+            <radialGradient id="sakuraPetal" cx="35%" cy="30%">
+                <stop offset="0%" stop-color="#fff0f6"/>
+                <stop offset="38%" stop-color="#ffc4dc"/>
+                <stop offset="75%" stop-color="#e987b2"/>
+                <stop offset="100%" stop-color="#a94f7b"/>
+            </radialGradient>
+
+            <radialGradient id="sakuraCenter">
+                <stop offset="0%" stop-color="#fff9d9"/>
+                <stop offset="55%" stop-color="#ffd3e4"/>
+                <stop offset="100%" stop-color="#ed91b8"/>
+            </radialGradient>
+
+            <linearGradient id="sakuraBark" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#392a32"/>
+                <stop offset="35%" stop-color="#926477"/>
+                <stop offset="65%" stop-color="#654451"/>
+                <stop offset="100%" stop-color="#30242d"/>
+            </linearGradient>
+
+            <filter id="sakuraGlow" x="-60%" y="-60%" width="220%" height="220%">
+                <feGaussianBlur stdDeviation="5"/>
+            </filter>
+
+            <!-- Один цветок -->
+            <g id="sakuraFlower">
+                <g fill="url(#sakuraPetal)" stroke="#d978a3" stroke-width=".7">
+                    <ellipse cy="-13" rx="9" ry="15"/>
+                    <ellipse cy="-13" rx="9" ry="15" transform="rotate(72)"/>
+                    <ellipse cy="-13" rx="9" ry="15" transform="rotate(144)"/>
+                    <ellipse cy="-13" rx="9" ry="15" transform="rotate(216)"/>
+                    <ellipse cy="-13" rx="9" ry="15" transform="rotate(288)"/>
+                </g>
+                <circle r="5.5" fill="url(#sakuraCenter)"/>
+                <g stroke="#fff4f8" stroke-width="1" stroke-linecap="round">
+                    <path d="M0 0 L0 -8 M0 0 L7 -3 M0 0 L5 6 M0 0 L-5 6 M0 0 L-7 -3"/>
+                </g>
+            </g>
+        </defs>
+
+        <!-- Мягкое свечение за кроной -->
+        <g opacity=".35" filter="url(#sakuraGlow)" fill="#e98ab5">
+            <ellipse cx="390" cy="135" rx="190" ry="100"/>
+            <ellipse cx="570" cy="290" rx="120" ry="150"/>
+            <ellipse cx="265" cy="210" rx="120" ry="90"/>
+        </g>
+
+        <!-- Основной ствол -->
+        <g fill="none" stroke="url(#sakuraBark)" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M700 670 C625 560 566 478 542 365 C520 270 492 173 350 62"
+                  stroke-width="27"/>
+            <path d="M575 440 C493 408 414 355 350 274 C297 207 254 133 207 78"
+                  stroke-width="16"/>
+            <path d="M520 315 C565 253 610 190 670 145"
+                  stroke-width="12"/>
+            <path d="M450 250 C407 185 394 111 414 38"
+                  stroke-width="10"/>
+            <path d="M355 280 C276 269 204 232 124 168"
+                  stroke-width="10"/>
+            <path d="M625 525 C646 455 674 412 710 378"
+                  stroke-width="12"/>
+            <path d="M310 225 C268 195 237 155 222 111"
+                  stroke-width="6"/>
+            <path d="M590 390 C631 344 660 307 686 265"
+                  stroke-width="6"/>
+            <path d="M414 150 C455 118 477 82 484 40"
+                  stroke-width="5"/>
+            <path d="M250 230 C208 220 172 194 143 160"
+                  stroke-width="5"/>
+        </g>
+
+        <!-- Тонкая фактура коры -->
+        <g fill="none" stroke="#c18a9e" stroke-width="1.5" opacity=".35" stroke-linecap="round">
+            <path d="M674 610 Q620 540 604 480"/>
+            <path d="M645 565 Q625 535 618 505"/>
+            <path d="M545 390 Q526 330 518 285"/>
+            <path d="M490 320 Q456 285 432 252"/>
+            <path d="M370 270 Q328 247 299 215"/>
+            <path d="M425 205 Q410 157 415 112"/>
+        </g>
+
+        <!-- Плотные группы цветков -->
+        <g opacity=".96">
+            <use href="#sakuraFlower" transform="translate(350 70) scale(1.25)"/>
+            <use href="#sakuraFlower" transform="translate(310 95) scale(.8)"/>
+            <use href="#sakuraFlower" transform="translate(390 105) scale(.9)"/>
+            <use href="#sakuraFlower" transform="translate(435 62) scale(.75)"/>
+            <use href="#sakuraFlower" transform="translate(210 82) scale(1.15)"/>
+            <use href="#sakuraFlower" transform="translate(175 115) scale(.8)"/>
+            <use href="#sakuraFlower" transform="translate(250 135) scale(.9)"/>
+            <use href="#sakuraFlower" transform="translate(650 135) scale(1.3)"/>
+            <use href="#sakuraFlower" transform="translate(610 175) scale(.85)"/>
+            <use href="#sakuraFlower" transform="translate(675 205) scale(.9)"/>
+            <use href="#sakuraFlower" transform="translate(530 325) scale(1.25)"/>
+            <use href="#sakuraFlower" transform="translate(485 350) scale(.85)"/>
+            <use href="#sakuraFlower" transform="translate(575 370) scale(.9)"/>
+            <use href="#sakuraFlower" transform="translate(120 170) scale(.85)"/>
+            <use href="#sakuraFlower" transform="translate(150 205) scale(.7)"/>
+            <use href="#sakuraFlower" transform="translate(420 175) scale(.8)"/>
+            <use href="#sakuraFlower" transform="translate(450 210) scale(.7)"/>
+            <use href="#sakuraFlower" transform="translate(675 385) scale(.9)"/>
+            <use href="#sakuraFlower" transform="translate(635 420) scale(.75)"/>
+        </g>
+
+        <!-- Отдельные лепестки в воздухе -->
+        <g fill="#f4a6c7" opacity=".85">
+            <ellipse cx="475" cy="105" rx="5" ry="9" transform="rotate(35 475 105)"/>
+            <ellipse cx="285" cy="165" rx="4" ry="7" transform="rotate(-35 285 165)"/>
+            <ellipse cx="585" cy="245" rx="5" ry="8" transform="rotate(55 585 245)"/>
+            <ellipse cx="390" cy="310" rx="4" ry="7" transform="rotate(-25 390 310)"/>
+            <ellipse cx="620" cy="85" rx="4" ry="7" transform="rotate(40 620 85)"/>
+            <ellipse cx="470" cy="390" rx="5" ry="8" transform="rotate(-45 470 390)"/>
+            <ellipse cx="300" cy="55" rx="4" ry="7" transform="rotate(25 300 55)"/>
+        </g>
+
+        <!-- Светлые точки -->
+        <g fill="#fff0f6" opacity=".9">
+            <circle cx="350" cy="70" r="3"/>
+            <circle cx="210" cy="82" r="3"/>
+            <circle cx="650" cy="135" r="3"/>
+            <circle cx="530" cy="325" r="3"/>
+            <circle cx="420" cy="175" r="2.5"/>
+        </g>
+ </svg>
+</div>
+
+<!-- WEBSTUDIO 3D SCENE -->
+<div class="hero-3d-scene" id="hero-3d-scene">
+    <div class="scene-glow"></div>
+
+    <div class="orbital-system">
+        <div class="orbital-ring ring-one"></div>
+        <div class="orbital-ring ring-two"></div>
+        <div class="orbital-ring ring-three"></div>
+
+        <div class="core-orb">
+            <div class="core-highlight"></div>
+            <div class="core-shine"></div>
+        </div>
+
+        <div class="orbit-dot dot-one"></div>
+        <div class="orbit-dot dot-two"></div>
+        <div class="orbit-dot dot-three"></div>
+    </div>
+
+   
+
+<button class="sphere-hint" id="sphere-hint" type="button">
+    ЖМИ ЖМИ ЖМИ <span>↓</span>
+</button>
+</div>
+
+<div class="hero-content">
+
+                <div class="hero-label">
+                    <span class="status-dot"></span>
+                    DIGITAL STUDIO / 2026
+                </div>
+
+              <h1>
+    <span class="hero-static">Создаём</span>
+    <span class="changing-text">образ вашего бизнеса.</span>
+</h1>
+
+                <p class="hero-description">
+                    Разрабатываем современные сайты с характером.
+                    Продуманный дизайн, удобство и внимание к деталям.
+                </p>
+
+                <div class="hero-actions">
+<a href="#contact" class="main-button epic-button">
+    <span>ДАВАЙ СОЗДАДИМ НЕЧТО ОСОБЕННОЕ</span>
+    <span class="epic-arrow">↗</span>
+</a>
+
+                    <a href="#portfolio" class="secondary-button">
+                        Смотреть проекты ↓
+                    </a>
+                </div>
+
+                <div class="hero-meta">
+                    <span>DESIGN</span>
+                    <span>DEVELOPMENT</span>
+                    <span>CREATIVE THINKING</span>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="visual-top">
+                    <span>SELECTED DESIGN</span>
+                    <span>№ 001 — 2026</span>
+                </div>
+
+                <div class="browser-window">
+
+                    <div class="browser-bar">
+                        <div class="browser-dots">
+                            <i></i><i></i><i></i>
+                        </div>
+                        <span>yourbrand.com</span>
+                        <span>↗</span>
+                    </div>
+
+                    <div class="browser-content">
+
+                        <div class="mockup-switcher">
+                            <button class="mockup-tab active" data-project="barber">BARBER</button>
+                            <button class="mockup-tab" data-project="restaurant">RESTAURANT</button>
+                            <button class="mockup-tab" data-project="creative">CREATIVE</button>
+                        </div>
+
+                        <div class="mockup-nav">
+                            <strong id="mockup-logo">ART'BARBER.</strong>
+                            <span id="mockup-nav-links">УСЛУГИ　 МАСТЕРА　 КОНТАКТЫ</span>
+                        </div>
+<div class="mockup-main" id="mockup-main">
+
+    <div class="mockup-photo" id="mockup-photo">
+        <div class="mockup-photo-overlay"></div>
+
+        <div class="mockup-photo-content">
+            <span class="mockup-tag" id="mockup-tag">
+                MEN'S GROOMING
+            </span>
+
+            <h2 id="mockup-title">
+                ТВОЙ СТИЛЬ.<br>
+                <em>ТВОИ ПРАВИЛА.</em>
+            </h2>
+
+            <p id="mockup-description">
+                Место, где создают характер.
+            </p>
+
+            <div class="mockup-button" id="mockup-button">
+                ЗАПИСАТЬСЯ ↗
+            </div>
+        </div>
+    </div>
+
+</div>
+
+                        <div class="mockup-bottom">
+                            <span id="mockup-category">BARBER STUDIO</span>
+                            <span>EST. 2026</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="visual-note">
+                    <span>01 / DESIGN CONCEPT</span>
+                    <span>MADE TO STAND OUT.</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INTRO -->
+        <section class="intro">
+            <div class="intro-number">01 — OUR APPROACH</div>
+
+            <div class="intro-content">
+                <p>
+                    Хороший сайт — это больше, чем просто страница
+                    в интернете. Это первое впечатление о вашем бизнесе.
+                </p>
+
+                <span>
+                    Мы помогаем компаниям выглядеть современно,
+                    понятно рассказывать о своих услугах и получать
+                    обращения от потенциальных клиентов.
+                </span>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services" id="services">
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">02 / WHAT WE DO</p>
+                    <h2>От идеи<br>до <span>результата.</span></h2>
+                </div>
+
+                <p class="section-description">
+                    Создаём сайты, которые соответствуют
+                    характеру вашего бизнеса.
+                </p>
+            </div>
+
+            <div class="service-grid">
+
+                <article class="service-card">
+                    <div class="card-top">
+                        <span>01</span>
+                        <span>↗</span>
+                    </div>
+                    <div class="service-icon">✳</div>
+                    <h3>Сайты-визитки</h3>
+                    <p>
+                        Представим ваш бизнес в интернете.
+                        Информация, контакты и услуги в одном месте.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="card-top">
+                        <span>02</span>
+                        <span>↗</span>
+                    </div>
+                    <div class="service-icon">◈</div>
+                    <h3>Бизнес-сайты</h3>
+                    <p>
+                        Подробно расскажем о компании,
+                        покажем преимущества и поможем клиенту
+                        связаться с вами.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="card-top">
+                        <span>03</span>
+                        <span>↗</span>
+                    </div>
+                    <div class="service-icon">⌘</div>
+                    <h3>Лендинги</h3>
+                    <p>
+                        Яркая презентация одного продукта,
+                        услуги или специального предложения.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+<!-- NEXT PROJECT -->
+<section class="next-project">
+    <div class="next-project-inner">
+        <span class="section-label">03 / YOUR NEXT PROJECT</span>
+
+        <h2>
+            Ваша идея.<br>
+            <span>Наш следующий проект.</span>
+        </h2>
+
+        <p>
+            У каждого бизнеса своя история.
+            Поможем рассказать её через современный,
+            стильный и удобный сайт.
+        </p>
+
+        <a href="#contact" class="main-button">
+            Обсудить проект <span>↗</span>
+        </a>
+
+        <div class="next-project-decoration">
+            <span>WEB</span>
+            <span>STUDIO</span>
+            <span>2026</span>
+        </div>
+    </div>
+</section>
+
+        <!-- PROCESS -->
+        <section class="process">
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">04 / HOW WE WORK</p>
+                    <h2>Всё просто.<br><span>По шагам.</span></h2>
+                </div>
+            </div>
+
+            <div class="process-list">
+
+                <div class="process-item">
+                    <span>01</span>
+                    <h3>Знакомство</h3>
+                    <p>Обсуждаем ваш бизнес, задачи и пожелания.</p>
+                    <span class="process-arrow">↗</span>
+                </div>
+
+                <div class="process-item">
+                    <span>02</span>
+                    <h3>Дизайн</h3>
+                    <p>Продумываем внешний вид и структуру сайта.</p>
+                    <span class="process-arrow">↗</span>
+                </div>
+
+                <div class="process-item">
+                    <span>03</span>
+                    <h3>Разработка</h3>
+                    <p>Собираем страницы и проверяем их работу.</p>
+                    <span class="process-arrow">↗</span>
+                </div>
+
+                <div class="process-item">
+                    <span>04</span>
+                    <h3>Запуск</h3>
+                    <p>Передаём готовый проект заказчику.</p>
+                    <span class="process-arrow">↗</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PRICES -->
+        <section class="prices" id="prices">
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">05 / INVESTMENT</p>
+                    <h2>Выберите свой<br><span>формат.</span></h2>
+                </div>
+
+                <p class="section-description">
+                    Решения для разных задач и масштабов бизнеса.
+                    Стоимость согласуем заранее.
+                </p>
+            </div>
+
+            <div class="price-grid">
+
+                <article class="price-card">
+                    <span class="price-label">01 / START</span>
+                    <h3>START</h3>
+
+                    <p class="price-description">
+                        Всё необходимое, чтобы заявить о своём бизнесе в интернете.
+                    </p>
+
+                    <div class="price-caption">СТОИМОСТЬ ПРОЕКТА</div>
+                    <div class="price">от 2 399 <small>₽</small></div>
+
+                    <ul>
+                        <li>Одностраничный сайт</li>
+                        <li>Адаптация под телефон</li>
+                        <li>Контакты и информация</li>
+                    </ul>
+
+                    <a href="#contact" class="price-button">
+                        Обсудить проект <span>↗</span>
+                    </a>
+                </article>
+
+                <article class="price-card featured">
+                    <span class="popular-badge">ПОПУЛЯРНЫЙ ВЫБОР</span>
+                    <span class="price-label">02 / BUSINESS</span>
+                    <h3>BUSINESS</h3>
+
+                    <p class="price-description">
+                        Полноценная презентация компании, услуг и преимуществ.
+                    </p>
+
+                    <div class="price-caption">СТОИМОСТЬ ПРОЕКТА</div>
+                    <div class="price">от 4 599 <small>₽</small></div>
+
+                    <ul>
+                        <li>Продуманная структура</li>
+                        <li>Несколько разделов</li>
+                        <li>Адаптация под телефон</li>
+                        <li>Форма или кнопки связи</li>
+                    </ul>
+
+                    <a href="#contact" class="price-button">
+                        Обсудить проект <span>↗</span>
+                    </a>
+                </article>
+
+                <article class="price-card">
+                    <span class="price-label">03 / PREMIUM</span>
+                    <h3>PREMIUM</h3>
+
+                    <p class="price-description">
+                        Индивидуальный подход к дизайну и задачам вашего проекта.
+                    </p>
+
+                    <div class="price-caption">СТОИМОСТЬ ПРОЕКТА</div>
+                    <div class="price">от 8 799 <small>₽</small></div>
+
+                    <ul>
+                        <li>Индивидуальный дизайн</li>
+                        <li>Расширенная структура</li>
+                        <li>Дополнительные функции</li>
+                    </ul>
+
+                    <a href="#contact" class="price-button">
+                        Обсудить проект <span>↗</span>
+                    </a>
+                </article>
+
+            </div>
+
+            <p class="price-note">
+                Финальная стоимость зависит от сложности проекта.
+                Домен, хостинг и дополнительные услуги рассчитываются отдельно.
+            </p>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+            <p class="section-label">06 / LET'S TALK</p>
+
+            <div class="contact-content">
+                <h2>
+                    Есть идея?<br>
+                    <span>Давайте создадим.</span>
+                </h2>
+
+                <p>
+                    Расскажите нам о своём проекте.
+                    Обсудим задачу, предложим решение и рассчитаем стоимость.
+                </p>
+
+                <a href="https://t.me/LibertyCode" class="main-button">
+                    Написать в Telegram <span>↗</span>
+                </a>
+            </div>
+
+            <div class="contact-bottom">
+                <span>LET'S MAKE IT REAL.</span>
+                <span>DIGITAL STUDIO / 2026</span>
+            </div>
+        </section>
+
+        <!-- STYLE SHOWCASE -->
+        <section class="style-showcase" id="styles">
+            <span class="section-label">DESIGN / 03</span>
+            <h2>Выбери свой <span>стиль.</span></h2>
+            <p class="styles-intro">Три направления. Один уникальный сайт.</p>
+
+
+            <div class="style-preview minimal" id="style-preview">
+                <div class="preview-top">
+                    <b id="preview-logo">STUDIO.</b>
+                    <span>ABOUT　 WORK　 CONTACT</span>
+                </div>
+
+                <div class="preview-content">
+                    <span id="preview-label">LESS IS MORE</span>
+                    <h3 id="preview-title">Простота —<br>это искусство.</h3>
+                    <p id="preview-text">Чистый дизайн. Сильная идея. Ничего лишнего.</p>
+                    <span class="preview-link">DISCOVER MORE ↗</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE GAME -->
+        <section class="game-section" id="game">
+            <div class="section-label">WEBSTUDIO / INTERACTIVE EXPERIENCE</div>
+
+            <h2>От идеи до результата</h2>
+
+            <p class="game-intro">
+                Каждая большая идея начинается с маленького шага.
+            </p>
+
+            <div class="game-world">
+
+                <div class="game-info info-left">
+                    <span>01 / CONCEPT</span>
+                    <h3>Идея</h3>
+                    <p>Находим концепцию будущего проекта.</p>
+                </div>
+
+                <div class="game-info info-right">
+                    <span>02 / DEVELOPMENT</span>
+                    <h3>Разработка</h3>
+                    <p>Превращаем идеи в строки кода.</p>
+                </div>
+
+                <div class="game-info info-bottom-left">
+                    <span>03 / DESIGN</span>
+                    <h3>Дизайн</h3>
+                    <p>Создаём уникальный внешний вид.</p>
+                </div>
+
+                <div class="game-info info-bottom-right">
+                    <span>04 / RESULT</span>
+                    <h3>Результат</h3>
+                    <p>Запускаем готовый сайт.</p>
+                </div>
+
+                <div class="game-container">
+                    <div class="game-hud">
+                        <span>SCORE: <b id="game-score">0</b></span>
+                        <span>BEST: <b id="game-best">0</b></span>
+                    </div>
+
+                    <canvas id="dino-game" width="800" height="300"></canvas>
+
+                    <div class="game-message" id="game-message">
+                        Нажми левой кнопкой мыши, чтобы начать!
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="#" class="logo">Dzeno<span>.</span></a>
+        <p>Создаём цифровое впечатление.</p>
+        <span>© 2026</span>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
